@@ -1,0 +1,35 @@
+* { box-sizing: border-box; font-family: system-ui, sans-serif; }
+body { margin: 0; background: #f4f6f8; color: #1f2937; }
+.container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+
+.header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+.search-bar { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+.search-bar input { width: 100%; max-width: 400px; padding: 10px 14px; border: 1px solid #d1d5db; border-radius: 8px; }
+
+.users-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.user-card { background: #fff; padding: 16px; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); display: flex; flex-direction: column; gap: 12px; }
+.user-card img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; background: #e5e7eb; }
+.user-info h3 { margin: 0 0 4px; }
+.user-info a { text-decoration: none; color: #2563eb; }
+.user-info p { margin: 0 0 4px; font-size: 14px; color: #4b5563; }
+
+.card-actions { display: flex; gap: 8px; margin-top: auto; }
+button { padding: 8px 14px; border: 1px solid #d1d5db; border-radius: 6px; background: #fff; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-primary { background: #6eeb25; color: #fff; border-color: #2563eb; }
+.btn-danger { color: #dc2626; border-color: #fca5a5; }
+
+.pagination { display: flex; justify-content: center; align-items: center; gap: 16px; margin-top: 24px; }
+
+.modal-backdrop { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; justify-content: center; align-items: center; padding: 16px; }
+.modal { background: #fff; padding: 24px; border-radius: 12px; width: 100%; max-width: 420px; }
+.modal form { display: flex; flex-direction: column; gap: 12px; }
+.modal label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.modal input { padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 6px; }
+.modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
+
+.detail-card { background: #fff; padding: 24px; border-radius: 12px; max-width: 600px; margin: 0 auto; }
+.detail-header { display: flex; align-items: center; gap: 16px; margin: 16px 0; }
+.detail-header img { width: 80px; height: 80px; border-radius: 50%; }
+.detail-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.status.error { color: #dc2626; }
